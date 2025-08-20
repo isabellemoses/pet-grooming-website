@@ -1,0 +1,385 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+      rel="stylesheet"/>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>Pet Grooming Center</title>
+  </head>
+  <body>
+    <nav>
+      <div class="nav__header">
+        <div class="nav__logo">
+          <a href="#">Pet Grooming Center</a>
+        </div>
+        <div class="nav__menu__btn" id="menu-btn">
+          <i class="ri-menu-line"></i>
+        </div>
+      </div>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="index.php">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.php">Contact Us</a></li>
+        <button onclick="window.location.href='book.html';" class="btn booknow-btn"><center>Book Now </center></button> 
+        <div>
+          <div class="dropdown">
+            <img src="assets/user_icon.png" class="header-image" alt="User" id="user-icon">
+            <div class="dropdown-content">
+                <a href="profile.php">View Profile</a>
+                <a href="view_booking_history.php">View Bookings</a>
+            </div>
+          <p class="user-text"><center>User</center></p>
+        </div>
+       
+
+      </ul>
+
+     
+
+     
+    </nav>
+    <header id="home">
+      <div class="section__container header__container">
+        <div class="header__content">
+          <h4>Welcome</h4>
+          <h1>Pawfect<br /><span>Style</span></h1>
+          <h2>We love pets like you do :)</h2>
+          <p>
+            From regular grooming sessions to specialized care,
+             we're here to ensure your pets look their best and feel their happiest!
+          </p>
+          <div class="header__btn">
+            <button onclick="window.location.href='book.html';">
+              Start Here!
+              <span><i class="ri-arrow-right-line"></i></span>
+            </button>
+            </div>
+        </div>
+        <div class="header__image">
+          
+          <img
+            src="assets/header-bg.png"
+            alt="header-bg"
+            class="header__image-bg"
+          />
+          <img src="assets/header.png" alt="header" />
+        </div>
+      </div>
+      <div class="header__bottom"></div>
+    </header>
+
+    <section class="section__container intro__container">
+      <p class="section__subheader">Intro</p>
+      <h2 class="section__header">Get to know us more</h2>
+      <div class="intro__grid">
+        <div class="intro__card">
+          <div class="intro__image">
+            <img src="assets/intro-1.png" alt="intro" />
+          </div>
+          <h4>Pet Experts</h4>
+          <p>
+            Meet our team of expert groomers, passionate about
+             keeping your pets looking fabulous and feeling their best!
+          </p>
+          <a href="#">Read More</a>
+        </div>
+        <div class="intro__card">
+          <div class="intro__image">
+            <img src="assets/intro-2.png" alt="intro" />
+          </div>
+          <h4>Pet Services</h4>
+          <p>
+            Offering a variety of grooming services to keep your pets looking great and feeling their best!
+          </p>
+          <a href="#">Read More</a>
+        </div>
+        <div class="intro__card">
+          <div class="intro__image">
+            <img src="assets/intro-3.png" alt="intro" />
+          </div>
+          <h4>Contact Us</h4>
+          <p>
+            Reach out to us for any inquiries or schedule an appointment for
+            your pet's care.
+          </p>
+          <a href="#">Read More</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section__container about__container" id="about">
+      <p class="section__subheader">About Us</p>
+      <h2 class="section__header">What we can do for you</h2>
+      <div class="about__row">
+        <div class="about__image">
+          <img src="assets/about-1.jpg" alt="about" />
+        </div>
+        <div class="about__content">
+          <span><img src="assets/about-1-icon.png" alt="about-icon" /></span>
+          <h4>Let us help your pet look and feel their best with our services!</h4>
+          <p>
+            Our skilled groomers are here to provide 
+            top-notch care and pampering to keep your pet looking and feeling their best!
+          </p>
+        </div>
+      </div>
+      <div class="about__row">
+        <div class="about__image">
+          <img src="assets/about-2.jpg" alt="about" />
+        </div>
+        <div class="about__content">
+          <span><img src="assets/about-2-icon.png" alt="about-icon" /></span>
+          <h4>Our caring team is dedicated to providing the best grooming experience for your pet</h4>
+          <p>
+            Your pet will be in good hands with our compassionate and
+            well-trained staff, who treat every pet like family.
+          </p>
+        </div>
+      </div>
+      <div class="about__row">
+        <div class="about__image">
+          <img src="assets/about-3.jpg" alt="about" />
+        </div>
+        <div class="about__content">
+          <span><img src="assets/about-3-icon.png" alt="about-icon" /></span>
+          <h4>Let us groom your precious and loved pet</h4>
+          <p>
+            From bathing to styling, we offer professional grooming services to
+            keep your pet looking and feeling their best.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="product" id="store">
+      <div class="section__container product__container">
+        <p class="section__subheader">Products</p>
+        <h2 class="section__header">Featured pet products</h2>
+        <div class="product__grid">
+          <div class="product__card">
+            <img src="assets/product-1.jpg" alt="product" />
+            <h4>Dog Trash Bag</h4>
+            <p>
+              Convenient and eco-friendly trash bags for easy pet waste
+              disposal.
+            </p>
+           
+          </div>
+          <div class="product__card">
+            <img src="assets/product-2.jpg" alt="product" />
+            <h4>Pet Accessories</h4>
+            <p>
+              Explore our range of stylish and functional accessories for your
+              furry friends.
+            </p>
+            
+          </div>
+          <div class="product__card">
+            <img src="assets/product-3.jpg" alt="product" />
+            <h4>Dog Food</h4>
+            <p>
+              Nutritious and delicious dog food to keep your pet healthy and
+              happy.
+            </p>
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section__container service__container" id="service">
+      <p class="section__subheader">Services</p>
+      <h2 class="section__header">What we can do for you</h2>
+      <div class="service__flex">
+        <div class="service__card">
+          <div>
+            <img src="assets/service-1.png" alt="service" />
+          </div>
+          <p>Spa bath</p>
+        </div>
+        <div class="service__card">
+          <div>
+            <img src="assets/service-2.png" alt="service" />
+          </div>
+          <p>Nail Clipping</p>
+        </div>
+        <div class="service__card">
+          <div>
+            <img src="assets/service-3.png" alt="service" />
+          </div>
+          <p>Full grooming</p>
+        </div>
+        <div class="service__card">
+          <div>
+            <img src="assets/service-4.png" alt="service" />
+          </div>
+          <p>Stylish haircuts</p>
+        </div>
+        <div class="service__card">
+          <div>
+            <img src="assets/service-5.png" alt="service" />
+          </div>
+          <p>Destressing Massages</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="client">
+      <div class="section__container client__container">
+        <p class="section__subheader">Testimonials</p>
+        <h2 class="section__header">What people say about us</h2>
+        <!-- Slider main container -->
+        <div class="swiper">
+          <!-- Additional required wrapper -->
+          <div class="swiper-wrapper">
+            <!-- Slides -->
+            <div class="swiper-slide">
+              <div class="client__card">
+                <div class="client__details">
+                  <img src="assets/client-1.jpg" alt="client" />
+                  <div>
+                    <h4>Sarah Johnson</h4>
+                    <h5>Graphic Designer</h5>
+                  </div>
+                </div>
+                <p>
+                  The care my dog received at Pawfect Style was exceptional. 
+                  The groomers were attentive and truly cared about my dog's comfort and happiness..
+                </p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="client__card">
+                <div class="client__details">
+                  <img src="assets/client-2.jpg" alt="client" />
+                  <div>
+                    <h4>Michael Adams</h4>
+                    <h5>Software Engineer</h5>
+                  </div>
+                </div>
+                <p>
+                  Pawfect Style made all the difference during my cat’s grooming session! 
+                  The team’s quick and expert care ensured my cat looked and felt their best in no time.
+                </p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="client__card">
+                <div class="client__details">
+                  <img src="assets/client-3.jpg" alt="client" />
+                  <div>
+                    <h4>Emily Martinez</h4>
+                    <h5>Teacher</h5>
+                  </div>
+                </div>
+                <p>
+                  I trust Pawfect Style with all my pets. Their team is professional, 
+                  and they always go the extra mile to ensure my pets leave looking their best and feeling happy.
+                </p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="client__card">
+                <div class="client__details">
+                  <img src="assets/client-4.jpg" alt="client" />
+                  <div>
+                    <h4>Jason Lee</h4>
+                    <h5>Marketing Specialist</h5>
+                  </div>
+                </div>
+                <p>
+                  The grooming services at Pawfect Style are fantastic! My pup
+                  always comes back looking fresh and happy.
+                </p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="client__card">
+                <div class="client__details">
+                  <img src="assets/client-5.jpg" alt="client" />
+                  <div>
+                    <h4>David Thompson</h4>
+                    <h5>Accountant</h5>
+                  </div>
+                </div>
+                <p>
+                  I've never seen a team so dedicated to pets. 
+                  Pawfect Style is my go-to grooming center for all my pet’s grooming needs.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+
+    <footer id="contact">
+      <div class="section__container footer__container">
+        <div class="footer__col">
+          <div class="footer__logo">
+            <a href="#">Pet Center</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <ul class="footer__links">
+            <li><a href="index.php">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Address</h4>
+          <ul class="footer__links">
+            <li><a href="#">Chembur,Mumbai </a></li>
+          <br />
+          <h4>Inquiries</h4>
+          <ul class="footer__links">
+            <li><a href="#">+91 0987654321</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Newsletter</h4>
+          <p>Stay updated with out latest news</p>
+          <form action="/">
+            <input type="text" placeholder="Your email" />
+            <button class="btn">
+              <i class="ri-arrow-right-line"></i>
+            </button>
+          </form>
+          <br />
+          <h4>Follow Us</h4>
+          <ul class="footer__socials">
+            <li>
+              <a href="https://www.facebook.com/login/"><i class="ri-facebook-fill"></i></a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/TwitterInc/"><i class="ri-twitter-fill"></i></a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/accounts/login/?hl=en"><i class="ri-instagram-line"></i></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>

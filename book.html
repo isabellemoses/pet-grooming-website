@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css" />
+    <title>Booking</title>
+</head>
+<body>
+    
+    <div class="order" id="Order">
+        <h1><span>Book</span>Now</h1>
+        <div class="order_main">
+        <div class="order_image">
+            <img src="assets/order_image.jpg">
+        </div>
+
+        <form action="booking.php" method="POST" onsubmit="clearForm()">
+            <div class="input">
+                <p>Name</p>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+
+            <div class="input">
+                <p>Email</p>
+                <input type="text" placeholder="Your email" name="email" id="email" required>
+            </div>
+
+            <div class="input">
+                <p>Phone Number</p>
+                <input type="text" placeholder="Your number" name="phoneno" id="phoneno" required>
+            </div>
+
+            <div class ="input">
+                <p>Select Service</p>
+                <select name="service" id="service" required>
+                    <option value="Nail_Clipping">Nail Clipping</option>
+                    <option value="Spa Bath">Spa Bath</option>
+                    <option value="Full Grooming">Full Grooming</option>
+                    <option value="Haircut">Haircut</option>
+                    <option value="Massages">Massages</option>
+                </select>
+            </div>
+
+            <div class = "input">
+            <p>Select Date</p>
+            <input type="date" name="date" id="date" required min="" onchange="checkDate()">
+            </div>
+
+            <div class ="input">
+                <p>Schedule Time</p>
+                <select name="time" id="time" required>
+                    <option value="10:00-12:00">10:00 - 12:00</option>
+                    <option value="2:00-4:00">2:00 - 4:00</option>
+                    <option value="5:00-7:00">5:00 - 7:00</option>
+                    <option value="8:00-10:00">8:00 - 10:00</option>
+                </select>
+            </div>
+
+            
+
+            <button type="submit" class="order_btn">Book Now</button>
+        </form>
+    </div>
+    </div>
+    <script>
+        // Set today's date as the minimum date allowed
+        document.getElementById('date').setAttribute('min', new Date().toISOString().split('T')[0]);
+        function clearForm() {
+            document.getElementById('contact-form').reset(); // Reset the form
+        }
+    </script>
+    
+</body>
+</html>
